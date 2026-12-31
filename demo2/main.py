@@ -4,7 +4,7 @@ app = FastAPI(title="FastAPI CI Demo")
 
 # Hard-coded data, so no database is needed
 USERS = {
-    1: {"id": 1, "name": "Asha", "role": "admin2"},
+    1: {"id": 1, "name": "Asha", "role": "admin"},
     2: {"id": 2, "name": "Ravi", "role": "developer"},
 }
 
