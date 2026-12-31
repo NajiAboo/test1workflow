@@ -7,4 +7,4 @@ jobs:
       - name: Hello World
         run: echo "Hello World"
       - name: Good bye
-        run: echo "Good byed"
+        run: echo "Good byedd"
