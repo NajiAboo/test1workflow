@@ -1,1 +1,15 @@
 
+name: Test Run
+on: workflow_dispatch
+jobs:
+  test:
+     runs-on: ubuntu-latest
+     steps:
+       - name: Conditional run
+         if: ${{github.event_name == "push"}}
+         run: echo "This is a push"
+       - name: Output github context
+        env:
+         DATA: ${{toJson(github)}}
+        run: echo "$DATA"
+    
