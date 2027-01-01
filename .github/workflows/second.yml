@@ -14,5 +14,20 @@ jobs:
          run: pip install -r demo2/requirements.txt
        - name: run test
          run: pytest -v
+  deploy:
+    runs-on: ubuntu-slim
+    steps:
+      - name: Get Latest Code
+        uses: actions/checkout@v7
+      - name: Install Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install Packages
+        run: pip install -r demo2/requirements.txt
+      - name: Build Project
+        run: python -m compileall main.py
+      - name: Deploy
+        run: echo "Deploying .. "
 
     
