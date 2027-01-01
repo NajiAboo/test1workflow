@@ -15,6 +15,7 @@ jobs:
        - name: run test
          run: pytest -v
   deploy:
+    needs: test
     runs-on: ubuntu-slim
     steps:
       - name: Get Latest Code
